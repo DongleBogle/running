@@ -10,9 +10,11 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
   <link rel="manifest" href="manifest.json" crossorigin="use-credentials">
+  <link rel="stylesheet" href="styles/strategy.css">
   <!-- @@PLATFORM_HEAD@@ -->
   <script src="js/platform.js"></script>
   <script src="js/common.js"></script>
+  <script src="js/strategy.js"></script>
   <style>
     :root {
       --bg-dark: #0a0e17;
@@ -48,13 +50,30 @@
     .card .hint { font-size: 0.78rem; color: var(--text-muted); margin-top: 8px; }
     .empty { color: var(--text-muted); font-size: 0.9rem; padding: 6px 0; }
     /* 빌드 시 넣는 다른 대회 링크 (scripts/seo.mjs) */
-    .related h2 + ul { margin-bottom: 14px; }
-    .related ul { list-style: none; display: grid; gap: 5px; }
-    .related li { font-size: 0.88rem; }
-    .related li a { color: var(--text-main); text-decoration: none; }
-    .related li a:hover { color: var(--accent-cyan); text-decoration: underline; }
-    .related li span { color: var(--text-muted); font-size: 0.78rem; margin-left: 4px; }
-    .related p { font-size: 0.85rem; }
+    .related { padding: 14px 16px; }
+    .related .rel-head { display: flex; align-items: center; gap: 6px; margin-bottom: 7px; }
+    .related .rel-head h2 { font-size: 0.9rem; color: var(--text-muted); font-weight: 700; margin-bottom: 0; }
+    .related .rel-count { font-size: 0.7rem; font-weight: 600; color: var(--text-muted); opacity: .75; font-variant-numeric: tabular-nums; }
+    .related .rel-grid { list-style: none; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 8px; }
+    .related .rel-grid li { min-width: 0; }
+    .related .rel-item { display: flex; align-items: center; gap: 8px; padding: 6px 10px;
+      background: rgba(10,14,23,.5); border: 1px solid rgba(30,41,59,.9); border-radius: 8px;
+      color: var(--text-main); text-decoration: none; font-size: 0.84rem;
+      transition: border-color .15s ease, background-color .15s ease; }
+    .related .rel-item:hover { border-color: rgba(6,182,212,.45); background: rgba(6,182,212,.06); }
+    .related .rel-item:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
+    .related .rel-date { flex: none; font-size: 0.76rem; font-variant-numeric: tabular-nums; color: var(--text-muted); white-space: nowrap; }
+    .related .rel-date small { font-size: 0.7rem; margin-left: 3px; opacity: .85; }
+    .related .rel-date.sun small { color: #f87171; }
+    .related .rel-date.sat small { color: #60a5fa; }
+    .related .rel-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-weight: 500; transition: color .15s ease; }
+    .related .rel-item:hover .rel-name { color: var(--accent-cyan); }
+    .related .rel-arrow { flex: none; font-size: 0.9rem; line-height: 1; color: var(--text-muted); opacity: .5; transition: transform .15s ease, color .15s ease, opacity .15s ease; }
+    .related .rel-item:hover .rel-arrow { color: var(--accent-cyan); opacity: 1; transform: translateX(2px); }
+    .related .rel-footer { text-align: right; }
+    .related .rel-grid + .rel-footer { margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--card-border); }
+    .related .rel-all { display: inline-flex; align-items: center; gap: 4px; font-size: 0.82rem; font-weight: 600; color: var(--accent-cyan); text-decoration: none; }
+    .related .rel-all:hover { text-decoration: underline; }
 
     .hero { display: flex; gap: 16px; align-items: flex-start; }
     .poster { flex: none; width: 160px; aspect-ratio: 1; border-radius: 12px; object-fit: cover; background: var(--card-border);
@@ -110,6 +129,9 @@
     .video .t { font-size: 0.8rem; padding: 6px 8px 0; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
     .video .c { font-size: 0.72rem; color: var(--text-muted); padding: 2px 8px 8px; }
 
+    @media (max-width: 620px) {
+      .related .rel-grid { grid-template-columns: 1fr; }
+    }
     @media (max-width: 560px) {
       .hero { flex-direction: column; }
       .poster { width: 100%; aspect-ratio: auto; height: 200px; }
@@ -148,7 +170,7 @@ function heroHtml(r) {
     <div class="meta"><div>📅 ${fmtDay(r.date)}</div><div>📍 ${esc(r.location || '장소 미정')}</div>
       ${reg.opensAt || reg.closesAt ? `<div>📝 접수 ${fmtDateTime(reg.opensAt)} ~ ${fmtDateTime(reg.closesAt)}</div>` : ''}</div>
     ${dists ? `<div class="badges">${dists}</div>` : ''}
-    <div class="actions">${reglink}<button type="button" class="btn btn-share" id="btnShareRace">🔗 공유하기</button></div></div></div></div>`;
+    <div class="actions">${reglink}<button type="button" class="btn" id="btnHeroStrategy" style="background:none;cursor:pointer;font:inherit">🎒 레이스 전략 보기</button><button type="button" class="btn btn-share" id="btnShareRace">🔗 공유하기</button></div></div></div></div>`;
 }
 
 function feesHtml(r) {
@@ -284,10 +306,34 @@ async function loadLiveVideos(r) {
   show(groups.after.length ? 'after' : 'before');
 }
 
+function mountRaceStrategy(r) {
+  if (!window.RaceStrategy) return;
+  const distMap = { dfull: RaceStrategy.FULL, dhalf: RaceStrategy.HALF, d10: 10, d5: 5 };
+  const kms = [...new Set((r.distances || []).map(d => distMap[distClass(d)]).filter(Boolean))].sort((a, b) => b - a);
+  const w = r.climate || null;
+  const tempSourceText = w && w.temp != null
+    ? `최근 ${w.years[1] - w.years[0] + 1}년 대회일 오전 평균 기온(${w.temp}°C)을 자동 반영했어요. 대회 직전 일기예보에 맞춰 바꿀 수 있어요.`
+    : '목표 기록과 예상 기온을 고르면 복장·에너지젤 보급 타이밍·준비물 체크리스트를 한눈에 정리해 드려요.';
+  const api = RaceStrategy.mount(document.getElementById('raceStrategy'), {
+    id: `race_${r.id}`,
+    title: r.name,
+    subtitle: `${fmtDay(r.date)} · ${r.location || ''}`.replace(/\s*·\s*$/, ''),
+    distances: kms.length ? kms : undefined,
+    defaultKm: kms[0],
+    defaultTemp: w && w.temp != null ? w.temp : 11,
+    defaultRain: !!(w && w.rainChance >= 35),
+    wind: w ? w.wind : null,
+    tempSourceText,
+    collapsible: true,
+  });
+  document.getElementById('btnHeroStrategy')?.addEventListener('click', () => api?.open(true));
+}
+
 function render(r) {
   document.title = `${r.name} (${r.date}) - MarathonNote`;
-  document.getElementById('page').innerHTML = heroHtml(r) + feesHtml(r) + weatherHtml(r) + mapHtml(r) +
-    videosHtml(r);
+  document.getElementById('page').innerHTML = heroHtml(r) + feesHtml(r) + weatherHtml(r) +
+    '<div id="raceStrategy"></div>' + mapHtml(r) + videosHtml(r);
+  mountRaceStrategy(r);
   document.getElementById('btnShareRace')?.addEventListener('click', function () {
     const lines = [r.name, `📅 ${fmtDay(r.date)} · 📍 ${r.location || '장소 미정'}`];
     if (r.distances && r.distances.length) lines.push(`🏃 ${r.distances.join(', ')}`);
