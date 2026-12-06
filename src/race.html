@@ -6,6 +6,10 @@
   <title>대회 정보 - MarathonNote</title>
   <!-- /race/<id> 주소에서도 js/, data/ 같은 상대경로가 루트 기준이 되도록 -->
   <base href="/">
+  <meta name="theme-color" content="#0a0e17">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json" crossorigin="use-credentials">
   <link rel="stylesheet" href="styles/strategy.css">
   <!-- @@PLATFORM_HEAD@@ -->
   <script src="js/platform.js"></script>
@@ -39,6 +43,8 @@
     .back { display: inline-block; color: var(--accent-cyan); font-size: 0.85rem; text-decoration: none; margin-bottom: 12px; cursor: pointer; background: none; border: none; font: inherit; }
     .btn { display: inline-block; padding: 8px 14px; border-radius: 8px; font-size: 0.85rem; font-weight: 600; text-decoration: none; border: 1px solid var(--card-border); color: var(--text-main); white-space: nowrap; }
     .btn-green { background: var(--accent-neon); color: #04120c; border-color: var(--accent-neon); }
+    .btn-share { background: transparent; cursor: pointer; font-family: inherit; transition: border-color .15s, color .15s; }
+    .btn-share:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); }
     .card { background: var(--card-bg); border: 1px solid var(--card-border); border-radius: 12px; padding: 16px; margin-bottom: 14px; }
     .card h2 { font-size: 1.02rem; margin-bottom: 10px; }
     .card .hint { font-size: 0.78rem; color: var(--text-muted); margin-top: 8px; }
@@ -164,7 +170,7 @@ function heroHtml(r) {
     <div class="meta"><div>📅 ${fmtDay(r.date)}</div><div>📍 ${esc(r.location || '장소 미정')}</div>
       ${reg.opensAt || reg.closesAt ? `<div>📝 접수 ${fmtDateTime(reg.opensAt)} ~ ${fmtDateTime(reg.closesAt)}</div>` : ''}</div>
     ${dists ? `<div class="badges">${dists}</div>` : ''}
-    <div class="actions">${reglink}<button type="button" class="btn" id="btnHeroStrategy" style="background:none;cursor:pointer;font:inherit">🎒 레이스 전략 보기</button></div></div></div></div>`;
+    <div class="actions">${reglink}<button type="button" class="btn" id="btnHeroStrategy" style="background:none;cursor:pointer;font:inherit">🎒 레이스 전략 보기</button><button type="button" class="btn btn-share" id="btnShareRace">🔗 공유하기</button></div></div></div></div>`;
 }
 
 function feesHtml(r) {
@@ -328,6 +334,16 @@ function render(r) {
   document.getElementById('page').innerHTML = heroHtml(r) + feesHtml(r) + weatherHtml(r) +
     '<div id="raceStrategy"></div>' + mapHtml(r) + videosHtml(r);
   mountRaceStrategy(r);
+  document.getElementById('btnShareRace')?.addEventListener('click', function () {
+    const lines = [r.name, `📅 ${fmtDay(r.date)} · 📍 ${r.location || '장소 미정'}`];
+    if (r.distances && r.distances.length) lines.push(`🏃 ${r.distances.join(', ')}`);
+    shareContent({
+      title: `${r.name} - MarathonNote`,
+      text: lines.join('\n'),
+      url: location.href,
+      button: this,
+    });
+  });
   loadLiveVideos(r);
 }
 
