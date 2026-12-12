@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "generatedAt": "2026-12-05T08:39",
+ "generatedAt": "2026-12-12T15:14",
  "races": [
   {
    "id": "2026-moak-trail-run-41df47c07e1b4237a10110f2eef09945",
@@ -365,6 +365,23 @@
    }
   },
   {
+   "id": "hwaseong-race-b82c8eed744545a487a4b74a0154e0d5",
+   "name": "화성레이스",
+   "date": "2026-12-12",
+   "location": "경기 화성시 봉담읍 봉담생태체육공원",
+   "distances": [
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-04",
+    "closesAt": "2026-11-14",
+    "closed": false,
+    "url": "https://hwaseongrace.com/"
+   }
+  },
+  {
    "id": "2026-season-end-marathon-f3610d51efff4ecea47481d8fa5f31d8",
    "name": "2026 시즌마감마라톤대회",
    "date": "2026-12-13",
@@ -466,6 +483,25 @@
     "closesAt": "2026-12-06",
     "closed": false,
     "url": "http://bamseom.com"
+   }
+  },
+  {
+   "id": "2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150",
+   "name": "2026 금산 송년 무료 초청 마라톤 축제",
+   "date": "2026-12-19",
+   "location": "충남 금산인삼엑스포주차장",
+   "distances": [
+    "~5km",
+    "10km",
+    "기타",
+    "풀"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": null,
+    "closesAt": null,
+    "closed": false,
+    "url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
    }
   },
   {

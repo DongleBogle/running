@@ -1,0 +1,146 @@
+{
+ "id": "2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150",
+ "name": "2026 금산 송년 무료 초청 마라톤 축제",
+ "nameEn": "2026 Geumsan Year-End Free Invitation Marathon Festival",
+ "date": "2026-12-19",
+ "location": "충남 금산인삼엑스포주차장",
+ "region": "충남",
+ "venue": "금산인삼엑스포주차장",
+ "distances": [
+  "~5km",
+  "10km",
+  "기타",
+  "풀"
+ ],
+ "fees": [
+  {
+   "category": "~5km",
+   "km": 4,
+   "fee": 5000,
+   "note": ""
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 5000,
+   "note": ""
+  },
+  {
+   "category": "기타",
+   "km": 20,
+   "fee": 5000,
+   "note": ""
+  },
+  {
+   "category": "풀",
+   "km": 42.2,
+   "fee": 5000,
+   "note": ""
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": null,
+  "closesAt": null,
+  "closed": false,
+  "url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
+ },
+ "source": "https://www.kormarathon.com/ko/races/2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150",
+ "coords": {
+  "lat": 36.6593,
+  "lon": 126.6729,
+  "precision": "region"
+ },
+ "climate": {
+  "years": [
+   2016,
+   2025
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": -0.8,
+  "tmin": -4.4,
+  "tmax": 4.6,
+  "humidity": 70,
+  "wind": 2.3,
+  "rainChance": 17,
+  "byYear": [
+   {
+    "year": 2025,
+    "temp": 3.4,
+    "tmin": -3.8,
+    "tmax": 13.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2024,
+    "temp": -4.3,
+    "tmin": -6.8,
+    "tmax": 3.1,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": -5.0,
+    "tmin": -7.3,
+    "tmax": 1.6,
+    "rain": 0.3
+   },
+   {
+    "year": 2022,
+    "temp": -8.3,
+    "tmin": -11.5,
+    "tmax": -1.1,
+    "rain": 0.1
+   },
+   {
+    "year": 2021,
+    "temp": -1.3,
+    "tmin": -3.5,
+    "tmax": 5.6,
+    "rain": 0.4
+   },
+   {
+    "year": 2020,
+    "temp": -4.7,
+    "tmin": -6.6,
+    "tmax": -0.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": -1.5,
+    "tmin": -4.5,
+    "tmax": 3.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2018,
+    "temp": 3.9,
+    "tmin": -2.0,
+    "tmax": 9.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2017,
+    "temp": -2.3,
+    "tmin": -3.2,
+    "tmax": 1.7,
+    "rain": 0.0
+   },
+   {
+    "year": 2016,
+    "temp": 7.4,
+    "tmin": 5.2,
+    "tmax": 13.4,
+    "rain": 2.7
+   }
+  ]
+ },
+ "generatedAt": "2026-12-12T15:14"
+}
