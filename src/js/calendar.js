@@ -1,5 +1,5 @@
 // 마라톤 캘린더 탭
-let calRaces = [], calLoaded = false, calFilterMode = 'all', calSelected = null;
+let calRaces = [], calLoaded = false, calFilterMode = 'all', calRegionMode = 'all', calSelected = null;
 const calNow = new Date();
 let calYear = calNow.getFullYear(), calMonth = calNow.getMonth();
 
@@ -18,9 +18,26 @@ const ymd = (y, m, d) => `${y}-${pad2(m + 1)}-${pad2(d)}`;
 function calParse(s) { return s ? new Date(s.length <= 10 ? s + 'T00:00:00' : s) : null; }
 
 const calDistSel = new Set();
+function calNormalizeRegion(r) {
+  const s = String(r.region || r.location || '').trim();
+  if (/^서울/.test(s)) return 'seoul';
+  if (/^(경기|인천)/.test(s)) return 'gyeonggi';
+  if (/^강원/.test(s)) return 'gangwon';
+  if (/^(충북|충남|충청|대전|세종)/.test(s)) return 'chungcheong';
+  if (/^(전북|전남|전라|광주)/.test(s)) return 'jeolla';
+  if (/^(경북|경남|경상|부산|대구|울산)/.test(s)) return 'gyeongsang';
+  if (/^제주/.test(s)) return 'jeju';
+  return 'other';
+}
 function calMatches(r) {
   if (calFilterMode !== 'all' && regStatus(r) !== calFilterMode) return false;
+  if (calRegionMode !== 'all' && calNormalizeRegion(r) !== calRegionMode) return false;
   return !calDistSel.size || (r.distances || []).some(d => calDistSel.has(distClass(d)));
+}
+function calRegion(region) {
+  calRegionMode = region;
+  document.querySelectorAll('#calRegionBar [data-region]').forEach(b => b.classList.toggle('active', b.dataset.region === region));
+  renderCalendar();
 }
 function calToggleDist(k) {
   calDistSel.has(k) ? calDistSel.delete(k) : calDistSel.add(k);
@@ -113,7 +130,7 @@ function renderCalList() {
         ${period ? `<div class="meta">${period}</div>` : ''}</div></a>${btn}</div>`;
   }).join('');
   const clear = calSelected ? ' <button class="cal-btn" onclick="calSelect(null)">월 전체 보기</button>' : '';
-  document.getElementById('calList').innerHTML = `<h3>${title}${clear}</h3>` + (items || '<div class="cal-empty">해당하는 대회가 없습니다.</div>');
+  document.getElementById('calList').innerHTML = `<h3>${title} <span class="cal-count">(${races.length}개)</span>${clear}</h3>` + (items || '<div class="cal-empty">해당하는 대회가 없습니다.</div>');
 }
 
 function calSelect(key) { calSelected = key === calSelected ? null : key; renderCalendar(); }

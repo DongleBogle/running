@@ -4,8 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>MarathonNote - 유튜브 주로 영상 추출 & 마라톤 캘린더</title>
+  <meta name="theme-color" content="#0a0e17">
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.json" crossorigin="use-credentials">
   <link rel="stylesheet" href="styles/app.css">
   <link rel="stylesheet" href="styles/shell.css">
   <link rel="stylesheet" href="styles/home.css">
@@ -492,6 +494,17 @@
       <button class="cal-dist dfull" data-d="dfull" onclick="calToggleDist('dfull')">풀</button>
       <button class="cal-btn" id="calDistClear" onclick="calClearDist()" hidden>전체 종목</button>
     </div>
+    <div class="cal-regionbar" id="calRegionBar">
+      <span class="lbl">지역</span>
+      <button class="cal-region active" data-region="all" onclick="calRegion('all')">전체</button>
+      <button class="cal-region" data-region="seoul" onclick="calRegion('seoul')">서울</button>
+      <button class="cal-region" data-region="gyeonggi" onclick="calRegion('gyeonggi')">경기·인천</button>
+      <button class="cal-region" data-region="gangwon" onclick="calRegion('gangwon')">강원</button>
+      <button class="cal-region" data-region="chungcheong" onclick="calRegion('chungcheong')">충청</button>
+      <button class="cal-region" data-region="jeolla" onclick="calRegion('jeolla')">전라</button>
+      <button class="cal-region" data-region="gyeongsang" onclick="calRegion('gyeongsang')">경상</button>
+      <button class="cal-region" data-region="jeju" onclick="calRegion('jeju')">제주</button>
+    </div>
     <div class="cal-grid" id="calGrid"></div>
     <div class="cal-legend">
       <span><i style="background:var(--accent-neon)"></i>접수중</span>
@@ -512,7 +525,10 @@
   </div>
 
   <section class="pace-card" id="paceGoal">
-    <h3>🎯 목표 기록 → 페이스 · 구간표</h3>
+    <div class="pace-card-head">
+      <h3>🎯 목표 기록 → 페이스 · 구간표</h3>
+      <button type="button" class="pace-share-btn" id="btnShareGoalPace">🔗 결과 공유</button>
+    </div>
     <div class="pace-row">
       <span class="lbl">종목</span>
       <div class="pace-chips" data-group="goalDist">

@@ -107,6 +107,25 @@
   for (const id of ['goalH', 'goalM', 'goalS', 'goalStart']) $(id).addEventListener('input', () => renderGoal(false));
   for (const id of ['goalPm', 'goalPs']) $(id).addEventListener('input', () => renderGoal(true));
 
+  const DIST_QUERY = { [FULL]: 'full', [HALF]: 'half', 10: '10', 5: '5' };
+  $('btnShareGoalPace')?.addEventListener('click', function () {
+    const total = hms('goalH', 'goalM', 'goalS');
+    if (!total) {
+      showToast('목표 기록을 먼저 입력해 주세요.');
+      return;
+    }
+    const pace = total / goalKm;
+    const distLabel = `${distName(goalKm)}${goalKm === FULL || goalKm === HALF ? ` ${goalKm}km` : ''}`;
+    const q = DIST_QUERY[goalKm] ? `?d=${DIST_QUERY[goalKm]}` : '';
+    const shareUrl = `${location.origin}${location.pathname}${q}`;
+    shareContent({
+      title: `마라톤 목표 페이스 (${distName(goalKm)} ${fmtDur(total)}) - MarathonNote`,
+      text: `🏃 마라톤 목표 페이스 (${distLabel})\n🎯 목표 기록: ${fmtDur(total)} · 평균 페이스: ${fmtPace(pace)}/km (${fmtSpeed(pace)})`,
+      url: shareUrl,
+      button: this,
+    });
+  });
+
   // ---- 2) 달린 기록 → 페이스 · 예상 기록 ----
   function renderRecord() {
     const km = Number($('recKm').value) || 0, total = hms('recH', 'recM', 'recS');
