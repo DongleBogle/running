@@ -1,0 +1,132 @@
+{
+ "id": "just-run10-sejong-2027-5322b99312f042e786b0fb70faa81a4f",
+ "name": "JUST RUN10 세종 상반기",
+ "nameEn": "JUST RUN10 Sejong 2027",
+ "date": "2027-02-27",
+ "location": "세종 세종마루공원 밑 금강변 인근",
+ "region": "세종",
+ "venue": "세종마루공원 밑 금강변 인근",
+ "distances": [
+  "5km",
+  "10km"
+ ],
+ "fees": [
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 45000,
+   "note": "5km"
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 50000,
+   "note": "10km"
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-11-24",
+  "closesAt": "2027-01-31",
+  "closed": false,
+  "url": "https://runten.co.kr/competitions/a6d83a00-01d5-44f2-8bca-9449612e5c90?tab=register"
+ },
+ "source": "https://www.kormarathon.com/ko/races/just-run10-sejong-2027-5322b99312f042e786b0fb70faa81a4f",
+ "coords": {
+  "lat": 36.48,
+  "lon": 127.289,
+  "precision": "region"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 2.5,
+  "tmin": -1.8,
+  "tmax": 9.8,
+  "humidity": 69,
+  "wind": 2.0,
+  "rainChance": 21,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 7.4,
+    "tmin": 3.6,
+    "tmax": 12.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2025,
+    "temp": 1.2,
+    "tmin": -4.6,
+    "tmax": 13.6,
+    "rain": 0.0
+   },
+   {
+    "year": 2024,
+    "temp": 2.3,
+    "tmin": -1.9,
+    "tmax": 9.1,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": 0.5,
+    "tmin": -3.3,
+    "tmax": 12.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 1.8,
+    "tmin": -3.2,
+    "tmax": 10.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2021,
+    "temp": 6.5,
+    "tmin": 1.7,
+    "tmax": 11.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2020,
+    "temp": 4.8,
+    "tmin": 1.7,
+    "tmax": 8.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": 6.4,
+    "tmin": 2.0,
+    "tmax": 10.8,
+    "rain": 0.9
+   },
+   {
+    "year": 2018,
+    "temp": 2.7,
+    "tmin": -4.0,
+    "tmax": 13.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2017,
+    "temp": 1.8,
+    "tmin": -3.6,
+    "tmax": 10.8,
+    "rain": 0.0
+   }
+  ]
+ },
+ "generatedAt": "2026-12-12T15:14"
+}

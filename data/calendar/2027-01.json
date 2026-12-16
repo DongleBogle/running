@@ -1,6 +1,6 @@
 {
  "month": "2027-01",
- "generatedAt": "2026-11-21T07:54",
+ "generatedAt": "2026-12-12T15:14",
  "races": [
   {
    "id": "2027-new-years-sunrise-run",
@@ -55,6 +55,41 @@
    }
   },
   {
+   "id": "19th-jecheon-uirimji-samhan-green-trail-shirtless-marathon-4432b94a15934d22892f72ff33a7bb1a",
+   "name": "제19회 제천의림지삼한초록길 알몸마라톤대회",
+   "date": "2027-01-10",
+   "location": "충북 의림지역사박물관",
+   "distances": [
+    "기타"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-14",
+    "closesAt": "2026-12-31",
+    "closed": false,
+    "url": "http://jcaaf.com/theme/jcaaf/html/participation/01.php"
+   }
+  },
+  {
+   "id": "21st-yeosu-ocean-marathon-c29a6dea12a941ceab34d12b275a78d6",
+   "name": "제21회 여수해양마라톤",
+   "date": "2027-01-10",
+   "location": "전남 여수진남경기장 주경기장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프",
+    "풀"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": null,
+    "closesAt": null,
+    "closed": true,
+    "url": "http://ysmarathon.co.kr/info/summary"
+   }
+  },
+  {
    "id": "2027-polar-bear-marathon-a34e9e8dd5bc4899bd3503b5aabda316",
    "name": "2027 북극곰 마라톤",
    "date": "2027-01-23",
@@ -70,6 +105,75 @@
     "closesAt": "2027-01-17",
     "closed": false,
     "url": "https://polarbearrun.kr/join/register.asp"
+   }
+  },
+  {
+   "id": "snow-trail-run-taebaek-2027-3b50e4e585fe43d2b95a36995abae76e",
+   "name": "스노우 트레일 런 태백 2027",
+   "date": "2027-01-24",
+   "location": "강원 태백고원체육관",
+   "distances": [
+    "기타"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-25",
+    "closesAt": null,
+    "closed": false,
+    "url": "https://forms.gle/Y7Z9zrYG2tky2zki6"
+   }
+  },
+  {
+   "id": "2027-daegwallyeong-series-winter-trail-run-trekking-at-sky-ranch-1281612390b148cf9a4f96a1cac3a23b",
+   "name": "2027 대관령 시리즈 겨울편 in 하늘목장 트레일런&트레킹",
+   "date": "2027-01-30",
+   "location": "강원 대관령 하늘목장 일대",
+   "distances": [
+    "~5km",
+    "5km",
+    "기타"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-23",
+    "closesAt": "2027-01-08",
+    "closed": false,
+    "url": "https://order.doortoout.com/5/47/93"
+   }
+  },
+  {
+   "id": "2027-hwaseong-gungpyeonghang-winter-training-marathon-d98b7e35700c44f68bd99a384dd2730c",
+   "name": "2027 화성 궁평항 동계 훈련마라톤대회",
+   "date": "2027-01-30",
+   "location": "경기 궁평항 에코팜 테마파크",
+   "distances": [
+    "10km",
+    "하프",
+    "기타"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": null,
+    "closesAt": null,
+    "closed": false,
+    "url": "https://kihogprun.co.kr/apply"
+   }
+  },
+  {
+   "id": "2027-daegwallyeong-nude-marathon-42ea1c95d55e49c5ac957fe6da79f94c",
+   "name": "2027 평창 대관령 알몸 마라톤대회",
+   "date": "2027-01-31",
+   "location": "강원 대관령눈꽃축제장",
+   "distances": [
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": null,
+    "closesAt": null,
+    "closed": false,
+    "url": "https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8/registration/apply"
    }
   }
  ]

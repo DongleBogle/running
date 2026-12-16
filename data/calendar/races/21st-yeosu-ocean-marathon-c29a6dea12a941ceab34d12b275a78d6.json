@@ -1,0 +1,146 @@
+{
+ "id": "21st-yeosu-ocean-marathon-c29a6dea12a941ceab34d12b275a78d6",
+ "name": "제21회 여수해양마라톤",
+ "nameEn": "21st Yeosu Ocean Marathon",
+ "date": "2027-01-10",
+ "location": "전남 여수진남경기장 주경기장",
+ "region": "전남",
+ "venue": "여수진남경기장 주경기장",
+ "distances": [
+  "5km",
+  "10km",
+  "하프",
+  "풀"
+ ],
+ "fees": [
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 20000,
+   "note": ""
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 30000,
+   "note": ""
+  },
+  {
+   "category": "하프",
+   "km": 21.1,
+   "fee": 40000,
+   "note": ""
+  },
+  {
+   "category": "풀",
+   "km": 42.2,
+   "fee": 60000,
+   "note": ""
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": null,
+  "closesAt": null,
+  "closed": true,
+  "url": "http://ysmarathon.co.kr/info/summary"
+ },
+ "source": "https://www.kormarathon.com/ko/races/21st-yeosu-ocean-marathon-c29a6dea12a941ceab34d12b275a78d6",
+ "coords": {
+  "lat": 34.64297,
+  "lon": 126.40143,
+  "precision": "region"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 2.3,
+  "tmin": -0.2,
+  "tmax": 5.9,
+  "humidity": 71,
+  "wind": 4.5,
+  "rainChance": 24,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 9.4,
+    "tmin": 1.2,
+    "tmax": 10.1,
+    "rain": 0.2
+   },
+   {
+    "year": 2025,
+    "temp": -5.6,
+    "tmin": -7.3,
+    "tmax": -1.2,
+    "rain": 0.2
+   },
+   {
+    "year": 2024,
+    "temp": 2.8,
+    "tmin": 0.3,
+    "tmax": 5.0,
+    "rain": 0.1
+   },
+   {
+    "year": 2023,
+    "temp": 0.0,
+    "tmin": -2.5,
+    "tmax": 10.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 1.9,
+    "tmin": -0.6,
+    "tmax": 6.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2021,
+    "temp": -2.2,
+    "tmin": -5.1,
+    "tmax": 2.7,
+    "rain": 1.5
+   },
+   {
+    "year": 2020,
+    "temp": 1.6,
+    "tmin": 0.0,
+    "tmax": 6.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": 1.6,
+    "tmin": 0.8,
+    "tmax": 4.9,
+    "rain": 0.1
+   },
+   {
+    "year": 2018,
+    "temp": 1.1,
+    "tmin": -2.3,
+    "tmax": 3.0,
+    "rain": 3.2
+   },
+   {
+    "year": 2017,
+    "temp": 4.1,
+    "tmin": 2.1,
+    "tmax": 5.5,
+    "rain": 0.0
+   }
+  ]
+ },
+ "generatedAt": "2026-12-12T15:14"
+}

@@ -1,6 +1,6 @@
 {
  "month": "2027-02",
- "generatedAt": "2026-12-05T08:39",
+ "generatedAt": "2026-12-12T15:14",
  "races": [
   {
    "id": "2027-jeonmahyeop-goheung-nuriho-marathon-cd28112a28d04ab7ac9141a02a466473",
@@ -93,6 +93,25 @@
    }
   },
   {
+   "id": "2027-goguryeo-marathon-d4d6ac9dde7049cba33f280735bbcaad",
+   "name": "2027 고구려마라톤 with XEXYMIX",
+   "date": "2027-02-21",
+   "location": "서울 성북구 우이천 다목적광장 (서울 성북구 석관동 3)",
+   "distances": [
+    "10km",
+    "하프",
+    "기타",
+    "풀"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-08",
+    "closesAt": "2027-01-22",
+    "closed": false,
+    "url": "https://runable.me/comp/21523"
+   }
+  },
+  {
    "id": "2027-cheongju-musimcheon-2-day-marathon-sun-88e51e9541724836bda4a07a88b45ec8",
    "name": "2027 전마협 청주 무심천 투데이 마라톤",
    "date": "2027-02-21",
@@ -125,6 +144,23 @@
     "closesAt": null,
     "closed": true,
     "url": "http://runfesta.co.kr"
+   }
+  },
+  {
+   "id": "just-run10-sejong-2027-5322b99312f042e786b0fb70faa81a4f",
+   "name": "JUST RUN10 세종 상반기",
+   "date": "2027-02-27",
+   "location": "세종 세종마루공원 밑 금강변 인근",
+   "distances": [
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-24",
+    "closesAt": "2027-01-31",
+    "closed": false,
+    "url": "https://runten.co.kr/competitions/a6d83a00-01d5-44f2-8bca-9449612e5c90?tab=register"
    }
   },
   {
@@ -165,25 +201,6 @@
    }
   },
   {
-   "id": "2027-goguryeo-marathon-d4d6ac9dde7049cba33f280735bbcaad",
-   "name": "2027 고구려 마라톤",
-   "date": "2027-02-28",
-   "location": "서울 한강시민공원 뚝섬유원지 수변마당",
-   "distances": [
-    "10km",
-    "하프",
-    "기타",
-    "풀"
-   ],
-   "image": "",
-   "registration": {
-    "opensAt": null,
-    "closesAt": null,
-    "closed": false,
-    "url": ""
-   }
-  },
-  {
    "id": "daegu-marathon-2027",
    "name": "2027 대구마라톤",
    "date": "2027-02-28",
@@ -198,6 +215,25 @@
     "closesAt": "2026-10-26",
     "closed": true,
     "url": "https://daegumarathon.daegu.go.kr/"
+   }
+  },
+  {
+   "id": "2027-jeongeup-donghak-marathon-952f62d1a3474c5f9af2d7a3978770ad",
+   "name": "2027 정읍동학마라톤대회",
+   "date": "2027-02-28",
+   "location": "전북 정읍체육트레이닝센터",
+   "distances": [
+    "5km",
+    "10km",
+    "기타",
+    "풀"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-17",
+    "closesAt": "2027-01-20",
+    "closed": false,
+    "url": "http://jp.myrunup.kr/home/entry/participate/agree.ubs"
    }
   },
   {
@@ -217,6 +253,25 @@
     "closesAt": "2026-12-20",
     "closed": false,
     "url": "https://jbrun31.com"
+   }
+  },
+  {
+   "id": "11th-korea-seoul-marathon-wildfire-prevention-73aaf702ce59437392b2e7c0a5592e30",
+   "name": "제11회 산불조심 한국서울마라톤대회",
+   "date": "2027-02-28",
+   "location": "서울 광평교 운동장 (송파둘레길 족구장)",
+   "distances": [
+    "기타",
+    "10km",
+    "하프",
+    "풀"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-09",
+    "closesAt": "2027-01-31",
+    "closed": false,
+    "url": "https://www.nobulrun.com/event/entryform.html?formid=event_nclbs097&entryMode=entry"
    }
   }
  ]

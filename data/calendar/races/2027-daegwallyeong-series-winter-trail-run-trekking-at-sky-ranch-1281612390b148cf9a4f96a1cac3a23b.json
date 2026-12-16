@@ -1,0 +1,151 @@
+{
+ "id": "2027-daegwallyeong-series-winter-trail-run-trekking-at-sky-ranch-1281612390b148cf9a4f96a1cac3a23b",
+ "name": "2027 대관령 시리즈 겨울편 in 하늘목장 트레일런&트레킹",
+ "nameEn": "2027 Daegwallyeong Series Winter Trail Run & Trekking at Sky Ranch",
+ "date": "2027-01-30",
+ "location": "강원 대관령 하늘목장 일대",
+ "region": "강원",
+ "venue": "대관령 하늘목장 일대",
+ "distances": [
+  "~5km",
+  "5km",
+  "기타"
+ ],
+ "fees": [
+  {
+   "category": "~5km",
+   "km": 0.6,
+   "fee": 30000,
+   "note": "키즈런 영유아부"
+  },
+  {
+   "category": "~5km",
+   "km": 1.2,
+   "fee": 30000,
+   "note": "키즈런 초등부"
+  },
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 50000,
+   "note": "스노우트레일런 5K (실측 5.1km)"
+  },
+  {
+   "category": "기타",
+   "km": 10.7,
+   "fee": 80000,
+   "note": "스노우트레일런 11K"
+  },
+  {
+   "category": "기타",
+   "km": 10.7,
+   "fee": 30000,
+   "note": "선자령 트레킹"
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-11-23",
+  "closesAt": "2027-01-08",
+  "closed": false,
+  "url": "https://order.doortoout.com/5/47/93"
+ },
+ "source": "https://www.kormarathon.com/ko/races/2027-daegwallyeong-series-winter-trail-run-trekking-at-sky-ranch-1281612390b148cf9a4f96a1cac3a23b",
+ "coords": {
+  "lat": 37.68712,
+  "lon": 128.76041,
+  "precision": "area"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": -7.6,
+  "tmin": -11.4,
+  "tmax": -2.2,
+  "humidity": 60,
+  "wind": 4.0,
+  "rainChance": 21,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": -13.2,
+    "tmin": -16.7,
+    "tmax": -5.1,
+    "rain": 0.0
+   },
+   {
+    "year": 2025,
+    "temp": -11.9,
+    "tmin": -15.1,
+    "tmax": -7.3,
+    "rain": 0.0
+   },
+   {
+    "year": 2024,
+    "temp": -5.9,
+    "tmin": -16.2,
+    "tmax": 2.3,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": -8.5,
+    "tmin": -11.1,
+    "tmax": -3.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": -7.7,
+    "tmin": -11.8,
+    "tmax": -0.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2021,
+    "temp": -7.5,
+    "tmin": -14.7,
+    "tmax": -1.2,
+    "rain": 0.7
+   },
+   {
+    "year": 2020,
+    "temp": -2.8,
+    "tmin": -4.2,
+    "tmax": -1.8,
+    "rain": 7.7
+   },
+   {
+    "year": 2019,
+    "temp": -1.0,
+    "tmin": -3.6,
+    "tmax": 4.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2018,
+    "temp": -15.1,
+    "tmin": -18.0,
+    "tmax": -6.7,
+    "rain": 0.4
+   },
+   {
+    "year": 2017,
+    "temp": -8.9,
+    "tmin": -14.1,
+    "tmax": -1.9,
+    "rain": 2.4
+   }
+  ]
+ },
+ "generatedAt": "2026-12-12T15:14"
+}
