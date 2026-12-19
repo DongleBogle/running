@@ -1,6 +1,6 @@
 {
  "month": "2027-02",
- "generatedAt": "2026-12-12T15:14",
+ "generatedAt": "2026-12-19T05:51",
  "races": [
   {
    "id": "2027-jeonmahyeop-goheung-nuriho-marathon-cd28112a28d04ab7ac9141a02a466473",
@@ -107,7 +107,7 @@
    "registration": {
     "opensAt": "2026-12-08",
     "closesAt": "2027-01-22",
-    "closed": false,
+    "closed": true,
     "url": "https://runable.me/comp/21523"
    }
   },

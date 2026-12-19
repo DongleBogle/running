@@ -30,7 +30,7 @@
  "registration": {
   "opensAt": "2026-10-28",
   "closesAt": "2026-12-31",
-  "closed": false,
+  "closed": true,
   "url": "http://새해일출런.kr/"
  },
  "source": "https://www.kormarathon.com/ko/races/2027-new-years-sunrise-run",
@@ -128,5 +128,5 @@
    }
   ]
  },
- "generatedAt": "2026-11-21T07:54"
+ "generatedAt": "2026-12-19T05:51"
 }
