@@ -34,8 +34,8 @@
  "image": "",
  "poster": "",
  "registration": {
-  "opensAt": null,
-  "closesAt": null,
+  "opensAt": "2026-11-15",
+  "closesAt": "2026-12-30",
   "closed": false,
   "url": "https://mara1080.com/event/d243ad5f-f193-4e72-9c7e-c46969437cf8/registration/apply"
  },
@@ -134,5 +134,5 @@
    }
   ]
  },
- "generatedAt": "2026-12-12T15:14"
+ "generatedAt": "2026-12-19T05:51"
 }
