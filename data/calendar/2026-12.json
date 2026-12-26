@@ -1,6 +1,6 @@
 {
  "month": "2026-12",
- "generatedAt": "2026-12-12T15:14",
+ "generatedAt": "2026-12-19T05:51",
  "races": [
   {
    "id": "2026-moak-trail-run-41df47c07e1b4237a10110f2eef09945",
@@ -500,7 +500,7 @@
    "registration": {
     "opensAt": null,
     "closesAt": null,
-    "closed": false,
+    "closed": true,
     "url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
    }
   },

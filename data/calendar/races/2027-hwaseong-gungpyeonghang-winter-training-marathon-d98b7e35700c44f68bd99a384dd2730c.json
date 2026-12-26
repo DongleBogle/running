@@ -35,8 +35,8 @@
  "image": "",
  "poster": "",
  "registration": {
-  "opensAt": null,
-  "closesAt": null,
+  "opensAt": "2026-12-01",
+  "closesAt": "2026-12-31",
   "closed": false,
   "url": "https://kihogprun.co.kr/apply"
  },
@@ -135,5 +135,5 @@
    }
   ]
  },
- "generatedAt": "2026-12-12T15:14"
+ "generatedAt": "2026-12-19T05:51"
 }

@@ -44,7 +44,7 @@
  "registration": {
   "opensAt": null,
   "closesAt": null,
-  "closed": false,
+  "closed": true,
   "url": "https://mara1080.com/event/48ef8481-d64a-4806-85ed-27293c4ea478"
  },
  "source": "https://www.kormarathon.com/ko/races/2026-geumsan-year-end-free-invitation-marathon-festival-faf1374eedfa4c61b6f11f8d49586150",
@@ -142,5 +142,5 @@
    }
   ]
  },
- "generatedAt": "2026-12-12T15:14"
+ "generatedAt": "2026-12-19T05:51"
 }
