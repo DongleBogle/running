@@ -1,0 +1,146 @@
+{
+ "id": "26th-hapcheon-cherry-blossom-marathon-d6c2405b191643d38661b96453e4c289",
+ "name": "제26회 합천벚꽃마라톤",
+ "nameEn": "26th Hapcheon Cherry Blossom Marathon",
+ "date": "2027-03-28",
+ "location": "경남 합천군 100리 벚꽃마라톤코스 일원 (집결: 합천공설운동장)",
+ "region": "경남",
+ "venue": "합천군 100리 벚꽃마라톤코스 일원 (집결: 합천공설운동장)",
+ "distances": [
+  "5km",
+  "10km",
+  "하프",
+  "풀"
+ ],
+ "fees": [
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 20000,
+   "note": "5km"
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 40000,
+   "note": "10km"
+  },
+  {
+   "category": "하프",
+   "km": 21.1,
+   "fee": 45000,
+   "note": "하프코스"
+  },
+  {
+   "category": "풀",
+   "km": 42.2,
+   "fee": 50000,
+   "note": "풀코스"
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-12-01",
+  "closesAt": "2026-12-02",
+  "closed": false,
+  "url": "https://www.hcmrt.or.kr/ko/sub2_3.html"
+ },
+ "source": "https://www.kormarathon.com/ko/races/26th-hapcheon-cherry-blossom-marathon-d6c2405b191643d38661b96453e4c289",
+ "coords": {
+  "lat": 35.56644,
+  "lon": 128.16583,
+  "precision": "area"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 10.5,
+  "tmin": 4.7,
+  "tmax": 17.9,
+  "humidity": 67,
+  "wind": 1.8,
+  "rainChance": 31,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 13.1,
+    "tmin": 5.9,
+    "tmax": 23.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2025,
+    "temp": 8.7,
+    "tmin": 6.2,
+    "tmax": 12.9,
+    "rain": 2.2
+   },
+   {
+    "year": 2024,
+    "temp": 8.5,
+    "tmin": 7.3,
+    "tmax": 10.3,
+    "rain": 24.2
+   },
+   {
+    "year": 2023,
+    "temp": 9.2,
+    "tmin": 0.9,
+    "tmax": 20.1,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 7.1,
+    "tmin": 2.1,
+    "tmax": 13.5,
+    "rain": 0.0
+   },
+   {
+    "year": 2021,
+    "temp": 12.7,
+    "tmin": 10.5,
+    "tmax": 17.9,
+    "rain": 3.8
+   },
+   {
+    "year": 2020,
+    "temp": 8.0,
+    "tmin": 5.4,
+    "tmax": 10.6,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": 11.6,
+    "tmin": 7.2,
+    "tmax": 20.7,
+    "rain": 0.0
+   },
+   {
+    "year": 2018,
+    "temp": 14.6,
+    "tmin": 7.2,
+    "tmax": 23.3,
+    "rain": 0.0
+   },
+   {
+    "year": 2017,
+    "temp": 7.5,
+    "tmin": 1.0,
+    "tmax": 14.9,
+    "rain": 0.1
+   }
+  ]
+ },
+ "generatedAt": "2027-01-02T07:24"
+}

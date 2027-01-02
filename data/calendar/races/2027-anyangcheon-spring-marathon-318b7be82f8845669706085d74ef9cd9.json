@@ -1,0 +1,139 @@
+{
+ "id": "2027-anyangcheon-spring-marathon-318b7be82f8845669706085d74ef9cd9",
+ "name": "2027 안양천 새봄맞이 마라톤",
+ "nameEn": "2027 Anyangcheon Spring Marathon",
+ "date": "2027-03-06",
+ "location": "서울 신정교 하부 영롱이 억새구장 (영등포구 문래동5가 31)",
+ "region": "서울",
+ "venue": "신정교 하부 영롱이 억새구장 (영등포구 문래동5가 31)",
+ "distances": [
+  "5km",
+  "10km",
+  "하프"
+ ],
+ "fees": [
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 50000,
+   "note": ""
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 50000,
+   "note": ""
+  },
+  {
+   "category": "하프",
+   "km": 21.1,
+   "fee": 50000,
+   "note": ""
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-12-15",
+  "closesAt": "2027-02-28",
+  "closed": false,
+  "url": "https://new-spring.kr/"
+ },
+ "source": "https://www.kormarathon.com/ko/races/2027-anyangcheon-spring-marathon-318b7be82f8845669706085d74ef9cd9",
+ "coords": {
+  "lat": 37.51734,
+  "lon": 126.87765,
+  "precision": "area"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 2.8,
+  "tmin": -1.4,
+  "tmax": 9.7,
+  "humidity": 69,
+  "wind": 2.5,
+  "rainChance": 17,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 0.9,
+    "tmin": -1.8,
+    "tmax": 4.4,
+    "rain": 0.7
+   },
+   {
+    "year": 2025,
+    "temp": 1.9,
+    "tmin": -1.7,
+    "tmax": 9.3,
+    "rain": 0.0
+   },
+   {
+    "year": 2024,
+    "temp": 3.7,
+    "tmin": 0.2,
+    "tmax": 9.6,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": 4.9,
+    "tmin": -2.1,
+    "tmax": 13.9,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": -0.6,
+    "tmin": -4.6,
+    "tmax": 5.6,
+    "rain": 0.0
+   },
+   {
+    "year": 2021,
+    "temp": 6.1,
+    "tmin": 1.5,
+    "tmax": 9.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2020,
+    "temp": 0.0,
+    "tmin": -5.4,
+    "tmax": 7.5,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": 6.3,
+    "tmin": 2.6,
+    "tmax": 11.1,
+    "rain": 0.8
+   },
+   {
+    "year": 2018,
+    "temp": 0.7,
+    "tmin": -4.2,
+    "tmax": 8.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2017,
+    "temp": -1.7,
+    "tmin": -4.8,
+    "tmax": 4.3,
+    "rain": 0.0
+   }
+  ]
+ },
+ "generatedAt": "2027-01-02T07:24"
+}

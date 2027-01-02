@@ -1,0 +1,131 @@
+{
+ "id": "15th-namsan-friendship-marathon-for-wildfire-prevention-b6377352d460438794045f26192a4616",
+ "name": "제15회 산불예방 남산 우정마라톤대회",
+ "nameEn": "15th Namsan Friendship Marathon for Wildfire Prevention",
+ "date": "2027-03-14",
+ "location": "서울 동대입구역 6번 출구(파출소 앞)",
+ "region": "서울",
+ "venue": "동대입구역 6번 출구(파출소 앞)",
+ "distances": [
+  "기타"
+ ],
+ "fees": [
+  {
+   "category": "기타",
+   "km": 8,
+   "fee": 60000,
+   "note": "8km"
+  },
+  {
+   "category": "기타",
+   "km": 15,
+   "fee": 60000,
+   "note": "15km"
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-03-22",
+  "closesAt": "2027-03-10",
+  "closed": false,
+  "url": "https://trail0948.mycafe24.com/home/main.php?link=event&einc=eapp&opp=20260326180029&csno=20220129141659"
+ },
+ "source": "https://www.kormarathon.com/ko/races/15th-namsan-friendship-marathon-for-wildfire-prevention-b6377352d460438794045f26192a4616",
+ "coords": {
+  "lat": 37.55938,
+  "lon": 127.00603,
+  "precision": "area"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 4.6,
+  "tmin": 0.0,
+  "tmax": 11.7,
+  "humidity": 69,
+  "wind": 2.2,
+  "rainChance": 14,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 4.8,
+    "tmin": 2.6,
+    "tmax": 11.6,
+    "rain": 0.0
+   },
+   {
+    "year": 2025,
+    "temp": 8.6,
+    "tmin": 3.4,
+    "tmax": 17.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2024,
+    "temp": 4.4,
+    "tmin": -0.7,
+    "tmax": 13.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": 4.9,
+    "tmin": 0.8,
+    "tmax": 12.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 9.0,
+    "tmin": 3.3,
+    "tmax": 13.7,
+    "rain": 7.5
+   },
+   {
+    "year": 2021,
+    "temp": 5.3,
+    "tmin": 2.3,
+    "tmax": 12.1,
+    "rain": 0.0
+   },
+   {
+    "year": 2020,
+    "temp": 0.2,
+    "tmin": -4.4,
+    "tmax": 7.0,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": 1.4,
+    "tmin": -3.7,
+    "tmax": 7.9,
+    "rain": 3.2
+   },
+   {
+    "year": 2018,
+    "temp": 10.8,
+    "tmin": 5.6,
+    "tmax": 19.5,
+    "rain": 0.0
+   },
+   {
+    "year": 2017,
+    "temp": 3.3,
+    "tmin": -1.8,
+    "tmax": 10.1,
+    "rain": 0.0
+   }
+  ]
+ },
+ "generatedAt": "2027-01-02T07:24"
+}

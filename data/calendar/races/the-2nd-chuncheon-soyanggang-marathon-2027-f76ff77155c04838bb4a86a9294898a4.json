@@ -1,0 +1,132 @@
+{
+ "id": "the-2nd-chuncheon-soyanggang-marathon-2027-f76ff77155c04838bb4a86a9294898a4",
+ "name": "제2회 입춘대길(入春大吉) 춘천 소양강마라톤대회",
+ "nameEn": "THE 2ND CHUNCHEON SOYANGGANG MARATHON 2027",
+ "date": "2027-03-27",
+ "location": "강원 춘천 소양강댐 하류 주차장 (신샘밭로 860)",
+ "region": "강원",
+ "venue": "춘천 소양강댐 하류 주차장 (신샘밭로 860)",
+ "distances": [
+  "5km",
+  "10km"
+ ],
+ "fees": [
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 50000,
+   "note": "입춘대길"
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 50000,
+   "note": "운수대통"
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-12-02",
+  "closesAt": "2027-02-12",
+  "closed": false,
+  "url": "https://ccpmarathon.kr/spring"
+ },
+ "source": "https://www.kormarathon.com/ko/races/the-2nd-chuncheon-soyanggang-marathon-2027-f76ff77155c04838bb4a86a9294898a4",
+ "coords": {
+  "lat": 37.94484,
+  "lon": 127.81384,
+  "precision": "area"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 7.2,
+  "tmin": 2.1,
+  "tmax": 14.7,
+  "humidity": 70,
+  "wind": 1.7,
+  "rainChance": 23,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 9.0,
+    "tmin": 3.2,
+    "tmax": 18.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2025,
+    "temp": 10.9,
+    "tmin": 7.3,
+    "tmax": 19.9,
+    "rain": 4.9
+   },
+   {
+    "year": 2024,
+    "temp": 5.9,
+    "tmin": -0.8,
+    "tmax": 14.6,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": 4.1,
+    "tmin": -0.1,
+    "tmax": 12.6,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 7.2,
+    "tmin": 1.4,
+    "tmax": 11.2,
+    "rain": 0.1
+   },
+   {
+    "year": 2021,
+    "temp": 11.2,
+    "tmin": 6.6,
+    "tmax": 15.8,
+    "rain": 15.8
+   },
+   {
+    "year": 2020,
+    "temp": 12.5,
+    "tmin": 6.5,
+    "tmax": 14.3,
+    "rain": 2.1
+   },
+   {
+    "year": 2019,
+    "temp": 8.4,
+    "tmin": 3.8,
+    "tmax": 15.2,
+    "rain": 0.2
+   },
+   {
+    "year": 2018,
+    "temp": 8.3,
+    "tmin": 2.8,
+    "tmax": 18.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2017,
+    "temp": 4.3,
+    "tmin": 0.3,
+    "tmax": 9.9,
+    "rain": 2.0
+   }
+  ]
+ },
+ "generatedAt": "2027-01-02T07:24"
+}
