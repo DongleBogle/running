@@ -1,0 +1,139 @@
+{
+ "id": "2027-money-today-broadcasting-independence-movement-day-marathon-c65fea9e2fe54544be61abbabb4c60fd",
+ "name": "2027 머니투데이방송 삼일절 마라톤",
+ "nameEn": "2027 Money Today Broadcasting Independence Movement Day Marathon",
+ "date": "2027-03-01",
+ "location": "서울 뚝섬한강공원 수변무대",
+ "region": "서울",
+ "venue": "뚝섬한강공원 수변무대",
+ "distances": [
+  "5km",
+  "10km",
+  "하프"
+ ],
+ "fees": [
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 35000,
+   "note": "기록칩 없음 · 제한 1시간"
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 60000,
+   "note": "기록칩 사용 · 제한 2시간"
+  },
+  {
+   "category": "하프",
+   "km": 21.1,
+   "fee": 60000,
+   "note": "기록칩 사용 · 제한 3시간"
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-10-01",
+  "closesAt": "2027-01-31",
+  "closed": false,
+  "url": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9/registration/apply"
+ },
+ "source": "https://www.kormarathon.com/ko/races/2027-money-today-broadcasting-independence-movement-day-marathon-c65fea9e2fe54544be61abbabb4c60fd",
+ "coords": {
+  "lat": 37.52983,
+  "lon": 127.06811,
+  "precision": "area"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 2.4,
+  "tmin": -1.7,
+  "tmax": 9.4,
+  "humidity": 69,
+  "wind": 2.2,
+  "rainChance": 20,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 5.7,
+    "tmin": 3.5,
+    "tmax": 12.6,
+    "rain": 0.8
+   },
+   {
+    "year": 2025,
+    "temp": 2.7,
+    "tmin": -0.8,
+    "tmax": 11.5,
+    "rain": 2.2
+   },
+   {
+    "year": 2024,
+    "temp": -5.4,
+    "tmin": -7.5,
+    "tmax": -0.7,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": 4.7,
+    "tmin": 0.5,
+    "tmax": 9.1,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 4.9,
+    "tmin": -2.9,
+    "tmax": 9.5,
+    "rain": 1.5
+   },
+   {
+    "year": 2021,
+    "temp": 5.7,
+    "tmin": 0.8,
+    "tmax": 6.9,
+    "rain": 59.4
+   },
+   {
+    "year": 2020,
+    "temp": 4.6,
+    "tmin": 1.0,
+    "tmax": 11.8,
+    "rain": 0.1
+   },
+   {
+    "year": 2019,
+    "temp": 2.4,
+    "tmin": -2.9,
+    "tmax": 11.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2018,
+    "temp": -0.6,
+    "tmin": -5.4,
+    "tmax": 2.9,
+    "rain": 0.8
+   },
+   {
+    "year": 2017,
+    "temp": 3.9,
+    "tmin": -0.4,
+    "tmax": 11.4,
+    "rain": 2.3
+   }
+  ]
+ },
+ "generatedAt": "2027-01-02T07:24"
+}

@@ -1,0 +1,139 @@
+{
+ "id": "2027-asan-hope-sharing-marathon-0e42010dd6764e908e8afba5aeff1bf8",
+ "name": "2027 아산희망나눔마라톤대회",
+ "nameEn": "2027 ASAN HOPE SHARING MARATHON",
+ "date": "2027-03-21",
+ "location": "충남 아산 은행나무길",
+ "region": "충남",
+ "venue": "아산 은행나무길",
+ "distances": [
+  "~5km",
+  "5km",
+  "10km"
+ ],
+ "fees": [
+  {
+   "category": "~5km",
+   "km": 2.5,
+   "fee": 21000,
+   "note": "2.5km 걷기"
+  },
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 45000,
+   "note": ""
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 45000,
+   "note": ""
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-12-04",
+  "closesAt": "2027-03-20",
+  "closed": false,
+  "url": "https://asanhope2027.imweb.me/"
+ },
+ "source": "https://www.kormarathon.com/ko/races/2027-asan-hope-sharing-marathon-0e42010dd6764e908e8afba5aeff1bf8",
+ "coords": {
+  "lat": 36.79955,
+  "lon": 127.01548,
+  "precision": "venue"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 7.2,
+  "tmin": 2.4,
+  "tmax": 13.9,
+  "humidity": 65,
+  "wind": 2.7,
+  "rainChance": 20,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 5.4,
+    "tmin": -0.9,
+    "tmax": 15.5,
+    "rain": 0.0
+   },
+   {
+    "year": 2025,
+    "temp": 11.1,
+    "tmin": 5.5,
+    "tmax": 18.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2024,
+    "temp": 3.5,
+    "tmin": -2.4,
+    "tmax": 10.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": 9.7,
+    "tmin": 2.7,
+    "tmax": 20.3,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 3.4,
+    "tmin": -2.4,
+    "tmax": 9.8,
+    "rain": 0.0
+   },
+   {
+    "year": 2021,
+    "temp": 6.1,
+    "tmin": 3.3,
+    "tmax": 8.9,
+    "rain": 0.2
+   },
+   {
+    "year": 2020,
+    "temp": 11.3,
+    "tmin": 5.8,
+    "tmax": 20.3,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": 9.0,
+    "tmin": 2.4,
+    "tmax": 13.4,
+    "rain": 4.7
+   },
+   {
+    "year": 2018,
+    "temp": 1.5,
+    "tmin": 0.4,
+    "tmax": 4.0,
+    "rain": 4.8
+   },
+   {
+    "year": 2017,
+    "temp": 5.9,
+    "tmin": 3.5,
+    "tmax": 10.8,
+    "rain": 0.0
+   }
+  ]
+ },
+ "generatedAt": "2027-01-02T07:24"
+}

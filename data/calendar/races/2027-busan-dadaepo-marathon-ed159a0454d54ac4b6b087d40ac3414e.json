@@ -1,0 +1,139 @@
+{
+ "id": "2027-busan-dadaepo-marathon-ed159a0454d54ac4b6b087d40ac3414e",
+ "name": "2027 부산 다대포 마라톤 대회",
+ "nameEn": "2027 Busan Dadaepo Marathon",
+ "date": "2027-03-14",
+ "location": "부산 부산 다대포해수욕장 일원",
+ "region": "부산",
+ "venue": "부산 다대포해수욕장 일원",
+ "distances": [
+  "5km",
+  "10km",
+  "하프"
+ ],
+ "fees": [
+  {
+   "category": "5km",
+   "km": 5,
+   "fee": 40000,
+   "note": "5km"
+  },
+  {
+   "category": "10km",
+   "km": 10,
+   "fee": 50000,
+   "note": "10km"
+  },
+  {
+   "category": "하프",
+   "km": 21.1,
+   "fee": 60000,
+   "note": "하프"
+  }
+ ],
+ "major": false,
+ "image": "",
+ "poster": "",
+ "registration": {
+  "opensAt": "2026-11-17",
+  "closesAt": "2026-12-06",
+  "closed": false,
+  "url": "https://dadaeporun.kr/sub/register.php"
+ },
+ "source": "https://www.kormarathon.com/ko/races/2027-busan-dadaepo-marathon-ed159a0454d54ac4b6b087d40ac3414e",
+ "coords": {
+  "lat": 35.0482,
+  "lon": 128.96602,
+  "precision": "area"
+ },
+ "climate": {
+  "years": [
+   2017,
+   2026
+  ],
+  "window": 3,
+  "hours": [
+   7,
+   11
+  ],
+  "temp": 8.4,
+  "tmin": 3.9,
+  "tmax": 13.7,
+  "humidity": 68,
+  "wind": 3.2,
+  "rainChance": 21,
+  "byYear": [
+   {
+    "year": 2026,
+    "temp": 6.0,
+    "tmin": 1.8,
+    "tmax": 11.9,
+    "rain": 0.0
+   },
+   {
+    "year": 2025,
+    "temp": 10.8,
+    "tmin": 5.8,
+    "tmax": 14.9,
+    "rain": 0.0
+   },
+   {
+    "year": 2024,
+    "temp": 6.8,
+    "tmin": 1.6,
+    "tmax": 15.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2023,
+    "temp": 7.2,
+    "tmin": 1.5,
+    "tmax": 12.4,
+    "rain": 0.0
+   },
+   {
+    "year": 2022,
+    "temp": 11.1,
+    "tmin": 9.8,
+    "tmax": 13.9,
+    "rain": 0.8
+   },
+   {
+    "year": 2021,
+    "temp": 9.1,
+    "tmin": 4.1,
+    "tmax": 15.7,
+    "rain": 0.0
+   },
+   {
+    "year": 2020,
+    "temp": 4.2,
+    "tmin": 1.4,
+    "tmax": 10.1,
+    "rain": 0.0
+   },
+   {
+    "year": 2019,
+    "temp": 4.2,
+    "tmin": 1.1,
+    "tmax": 10.9,
+    "rain": 0.0
+   },
+   {
+    "year": 2018,
+    "temp": 12.8,
+    "tmin": 8.2,
+    "tmax": 17.2,
+    "rain": 0.0
+   },
+   {
+    "year": 2017,
+    "temp": 8.9,
+    "tmin": 4.0,
+    "tmax": 11.5,
+    "rain": 3.8
+   }
+  ]
+ },
+ "generatedAt": "2027-01-02T07:24"
+}

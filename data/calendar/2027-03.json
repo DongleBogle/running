@@ -1,0 +1,434 @@
+{
+ "month": "2027-03",
+ "generatedAt": "2027-01-02T07:24",
+ "races": [
+  {
+   "id": "2027-money-today-broadcasting-independence-movement-day-marathon-c65fea9e2fe54544be61abbabb4c60fd",
+   "name": "2027 머니투데이방송 삼일절 마라톤",
+   "date": "2027-03-01",
+   "location": "서울 뚝섬한강공원 수변무대",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-10-01",
+    "closesAt": "2027-01-31",
+    "closed": false,
+    "url": "https://mara1080.com/event/83acaaf1-1e30-411a-ac71-5e909ba1f7d9/registration/apply"
+   }
+  },
+  {
+   "id": "%EC%84%9C%EB%8C%80%EB%AC%B8%EB%8F%85%EB%A6%BD%EB%AF%BC%EC%A3%BC%EB%A7%88%EB%9D%BC%ED%86%A4-a745ebd893c846ba800e7a43a7ba4bb0",
+   "name": "서대문독립민주마라톤",
+   "date": "2027-03-01",
+   "location": "서울 서대문형무소역사관(서울 서대문구 통일로 251)",
+   "distances": [
+    "기타",
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-17",
+    "closesAt": "2027-01-28",
+    "closed": false,
+    "url": "http://sdmrun.com"
+   }
+  },
+  {
+   "id": "2027-anyangcheon-spring-marathon-318b7be82f8845669706085d74ef9cd9",
+   "name": "2027 안양천 새봄맞이 마라톤",
+   "date": "2027-03-06",
+   "location": "서울 신정교 하부 영롱이 억새구장 (영등포구 문래동5가 31)",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-15",
+    "closesAt": "2027-02-28",
+    "closed": false,
+    "url": "https://new-spring.kr/"
+   }
+  },
+  {
+   "id": "2027-muju-firefly-half-marathon-26741c145eca4c9390b7cfb256c78f3d",
+   "name": "2027 무주 반딧불 하프 마라톤",
+   "date": "2027-03-07",
+   "location": "전북 무주 등나무운동장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-04",
+    "closesAt": "2027-01-27",
+    "closed": false,
+    "url": "https://mara1080.com/event/6b68a627-24cf-4844-ac1d-9358b2a54227"
+   }
+  },
+  {
+   "id": "2027-bucheon-international-10km-road-race-b888449d3c404207891c41415985e38d",
+   "name": "2027 부천국제10km로드레이스",
+   "date": "2027-03-07",
+   "location": "경기 부천중앙공원~심곡천 일원",
+   "distances": [
+    "~5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-17",
+    "closesAt": "2027-01-06",
+    "closed": false,
+    "url": "https://bskrun.co.kr/"
+   }
+  },
+  {
+   "id": "ahn-jung-geun-peace-marathon-377b5a66ad864f5caf5a579e6ad433f9",
+   "name": "제15회 안중근 평화 마라톤 대회",
+   "date": "2027-03-07",
+   "location": "서울 여의도한강공원 물빛광장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-15",
+    "closesAt": "2027-02-28",
+    "closed": false,
+    "url": "https://ajgrun.kr/"
+   }
+  },
+  {
+   "id": "2027-geumsan-ginseng-well-being-marathon-bc83cf7e1a7643be804d232caaf7e925",
+   "name": "2027 금산 인삼 웰빙 마라톤대회",
+   "date": "2027-03-13",
+   "location": "충남 금산인삼엑스포주차장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-17",
+    "closesAt": "2027-03-12",
+    "closed": false,
+    "url": "https://mara1080.com/event/6397382b-be8d-4aee-b724-68f9fad03f29"
+   }
+  },
+  {
+   "id": "21st-changnyeong-bugok-hot-springs-marathon-8c791184a616476d9c3f18d4ea2d0478",
+   "name": "제21회 창녕부곡온천마라톤대회",
+   "date": "2027-03-13",
+   "location": "경남 창녕스포츠파크 (창녕군 부곡면)",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-07",
+    "closesAt": "2026-12-07",
+    "closed": false,
+    "url": "https://www.cngmarathon.co.kr/ko/sub2_3.html"
+   }
+  },
+  {
+   "id": "korea-open-race-fa305d7772744bfebfe9466a5d01437e",
+   "name": "제5회 코리아오픈레이스",
+   "date": "2027-03-13",
+   "location": "서울 뚝섬한강공원 수변광장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-18",
+    "closesAt": "2027-02-13",
+    "closed": false,
+    "url": "https://www.koreaopenrace.com/"
+   }
+  },
+  {
+   "id": "2027-busan-dadaepo-marathon-ed159a0454d54ac4b6b087d40ac3414e",
+   "name": "2027 부산 다대포 마라톤 대회",
+   "date": "2027-03-14",
+   "location": "부산 부산 다대포해수욕장 일원",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-17",
+    "closesAt": "2026-12-06",
+    "closed": false,
+    "url": "https://dadaeporun.kr/sub/register.php"
+   }
+  },
+  {
+   "id": "2027-seongju-marathon-b36d878eec264b4ca573a0b160105d14",
+   "name": "2027 성주 참외 전국 마라톤 대회",
+   "date": "2027-03-14",
+   "location": "경북 성주별고을체육공원",
+   "distances": [
+    "5km",
+    "10km",
+    "하프",
+    "기타"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": null,
+    "closesAt": null,
+    "closed": false,
+    "url": ""
+   }
+  },
+  {
+   "id": "15th-namsan-friendship-marathon-for-wildfire-prevention-b6377352d460438794045f26192a4616",
+   "name": "제15회 산불예방 남산 우정마라톤대회",
+   "date": "2027-03-14",
+   "location": "서울 동대입구역 6번 출구(파출소 앞)",
+   "distances": [
+    "기타"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-03-22",
+    "closesAt": "2027-03-10",
+    "closed": false,
+    "url": "https://trail0948.mycafe24.com/home/main.php?link=event&einc=eapp&opp=20260326180029&csno=20220129141659"
+   }
+  },
+  {
+   "id": "28th-icheon-ceramics-marathon-b351141bc95b45e386a72813679707bd",
+   "name": "제28회 이천 도자기 마라톤대회",
+   "date": "2027-03-14",
+   "location": "경기 이천종합운동장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-07",
+    "closesAt": "2027-02-28",
+    "closed": false,
+    "url": "https://mara1080.com/event/2b3a03c4-4fc6-4d34-8a33-2449fafcaa23/registration/apply"
+   }
+  },
+  {
+   "id": "2nd-young-race-59b1af3bc0384d90b59bc7392ce2384e",
+   "name": "제2회 청춘레이스",
+   "date": "2027-03-14",
+   "location": "서울 우이천 다목적광장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-11-24",
+    "closesAt": "2027-03-07",
+    "closed": false,
+    "url": "https://youngrace.kr/join/register.asp"
+   }
+  },
+  {
+   "id": "2027-11th-pohang-steel-run-b5b1b9467e9e4f56af8aab74644034f6",
+   "name": "2027 제11회 포항철강마라톤",
+   "date": "2027-03-20",
+   "location": "경북 포항 송도해수욕장 일원",
+   "distances": [
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": null,
+    "closesAt": null,
+    "closed": false,
+    "url": ""
+   }
+  },
+  {
+   "id": "the-17th-yeouido-cherry-blossom-marathon-decfceceaf164d5a85c2ab1b9dc6b704",
+   "name": "제17회 여의도 벚꽃 마라톤대회",
+   "date": "2027-03-20",
+   "location": "서울 신정교하부육상트랙구장 (영등포구 영등포로2길 62)",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-16",
+    "closesAt": "2027-02-22",
+    "closed": false,
+    "url": "http://xn--js0bk9fwvdgzcd5e88r2kcx06a.kr/"
+   }
+  },
+  {
+   "id": "2027-seoul-marathon",
+   "name": "2027 서울마라톤 (동마, 동아 마라톤)",
+   "date": "2027-03-21",
+   "location": "서울 풀코스 광화문 광장, 10km 잠실종합운동장",
+   "distances": [
+    "10km",
+    "풀"
+   ],
+   "image": "data/calendar/images/10beaa3ed5ef657f.jpg",
+   "registration": {
+    "opensAt": "2026-06-01",
+    "closesAt": "2026-06-02",
+    "closed": false,
+    "url": "https://dongma.club/"
+   }
+  },
+  {
+   "id": "2027-asan-hope-sharing-marathon-0e42010dd6764e908e8afba5aeff1bf8",
+   "name": "2027 아산희망나눔마라톤대회",
+   "date": "2027-03-21",
+   "location": "충남 아산 은행나무길",
+   "distances": [
+    "~5km",
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-04",
+    "closesAt": "2027-03-20",
+    "closed": false,
+    "url": "https://asanhope2027.imweb.me/"
+   }
+  },
+  {
+   "id": "12th-kim-dae-jung-peace-marathon-7edcbcd19f474bef889bcae6a069ff42",
+   "name": "제12회 김대중 평화 마라톤",
+   "date": "2027-03-27",
+   "location": "서울 뚝섬한강공원 수변무대",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": null,
+    "closesAt": "2027-03-21",
+    "closed": false,
+    "url": "https://kdjrun.kr/join/register.asp"
+   }
+  },
+  {
+   "id": "the-24th-ulsan-maeil-taewha-river-international-marathon-738a21afca3543fcb1907e5c034950ff",
+   "name": "제24회 태화강 국제마라톤",
+   "date": "2027-03-27",
+   "location": "울산 울산 태화강국가정원 야외공연장",
+   "distances": [
+    "5km",
+    "10km",
+    "하프",
+    "풀"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2027-01-01",
+    "closesAt": "2027-02-21",
+    "closed": false,
+    "url": ""
+   }
+  },
+  {
+   "id": "the-2nd-chuncheon-soyanggang-marathon-2027-f76ff77155c04838bb4a86a9294898a4",
+   "name": "제2회 입춘대길(入春大吉) 춘천 소양강마라톤대회",
+   "date": "2027-03-27",
+   "location": "강원 춘천 소양강댐 하류 주차장 (신샘밭로 860)",
+   "distances": [
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-02",
+    "closesAt": "2027-02-12",
+    "closed": false,
+    "url": "https://ccpmarathon.kr/spring"
+   }
+  },
+  {
+   "id": "26th-hapcheon-cherry-blossom-marathon-d6c2405b191643d38661b96453e4c289",
+   "name": "제26회 합천벚꽃마라톤",
+   "date": "2027-03-28",
+   "location": "경남 합천군 100리 벚꽃마라톤코스 일원 (집결: 합천공설운동장)",
+   "distances": [
+    "5km",
+    "10km",
+    "하프",
+    "풀"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-01",
+    "closesAt": "2026-12-02",
+    "closed": false,
+    "url": "https://www.hcmrt.or.kr/ko/sub2_3.html"
+   }
+  },
+  {
+   "id": "3-15-marathon-6f1112df3bf94b43b569af1d4250a250",
+   "name": "제34회 3.15 마라톤대회",
+   "date": "2027-03-28",
+   "location": "경남 마산 3.15 해양누리공원",
+   "distances": [
+    "5km",
+    "10km"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-12-15",
+    "closesAt": "2027-02-28",
+    "closed": false,
+    "url": "https://www.masanmarathon.or.kr/marathon34/main.php"
+   }
+  },
+  {
+   "id": "the-3rd-yeonggwang-gwangpung-marathon-ffcf2cb209974006a5d722bc2021d312",
+   "name": "제3회 영광광풍마라톤",
+   "date": "2027-03-28",
+   "location": "전남 영광스포티움",
+   "distances": [
+    "5km",
+    "10km",
+    "하프"
+   ],
+   "image": "",
+   "registration": {
+    "opensAt": "2026-09-21",
+    "closesAt": "2027-01-31",
+    "closed": false,
+    "url": "https://mara1080.com/event/92394e8e-a27c-4c3a-b286-7233340a9e7a"
+   }
+  }
+ ]
+}
